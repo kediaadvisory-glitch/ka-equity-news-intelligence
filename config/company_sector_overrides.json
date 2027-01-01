@@ -1,0 +1,56 @@
+{
+  "Banks": {
+    "NSE": [
+      "AUBANK",
+      "AXISBANK",
+      "BANDHANBNK",
+      "BANKBARODA",
+      "BANKINDIA",
+      "MAHABANK",
+      "CANBK",
+      "CAPITALSFB",
+      "CENTRALBK",
+      "CUB",
+      "CSBBANK",
+      "DCBBANK",
+      "DHANBANK",
+      "EQUITASBNK",
+      "ESAFSFB",
+      "FINOPB",
+      "HDFCBANK",
+      "ICICIBANK",
+      "IDBI",
+      "IDFCFIRSTB",
+      "INDIANB",
+      "IOB",
+      "INDUSINDBK",
+      "JSFB",
+      "KARURVYSYA",
+      "KOTAKBANK",
+      "PSB",
+      "PNB",
+      "RBLBANK",
+      "SBIN",
+      "SURYODAY",
+      "TMB",
+      "FEDERALBNK",
+      "J&KBANK",
+      "KTKBANK",
+      "SOUTHBANK",
+      "UCOBANK",
+      "UJJIVANSFB",
+      "UNIONBANK",
+      "UTKARSHBNK",
+      "YESBANK"
+    ],
+    "BSE": []
+  },
+  "Financial Services": {
+    "NSE": [
+      "INDBANK"
+    ],
+    "BSE": [
+      "INDBNK"
+    ]
+  }
+}

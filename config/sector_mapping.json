@@ -1,0 +1,83 @@
+{
+  "Oil & Gas": [
+    "Oil & Gas",
+    "Oil Gas & Consumable Fuels"
+  ],
+  "Realty": [
+    "Realty",
+    "Real Estate"
+  ],
+  "Power": [
+    "Power"
+  ],
+  "Pharma & Health": [
+    "Pharma & Health",
+    "Healthcare",
+    "Pharmaceuticals"
+  ],
+  "Services": [
+    "Services"
+  ],
+  "Banks": [
+    "Banks",
+    "Banking"
+  ],
+  "Construction": [
+    "Construction",
+    "Infrastructure"
+  ],
+  "Auto": [
+    "Auto",
+    "Automobile and Auto Components",
+    "Automobile"
+  ],
+  "Telecom": [
+    "Telecom",
+    "Telecommunication"
+  ],
+  "Consumer Services": [
+    "Consumer Services"
+  ],
+  "Capital Goods": [
+    "Capital Goods"
+  ],
+  "Financial Services": [
+    "Financial Services",
+    "Finance",
+    "NBFC",
+    "Insurance"
+  ],
+  "Metals": [
+    "Metals",
+    "Metals & Mining"
+  ],
+  "Consumer Durables": [
+    "Consumer Durables"
+  ],
+  "Cement & Materials": [
+    "Cement & Materials",
+    "Construction Materials",
+    "Cement"
+  ],
+  "IT": [
+    "IT",
+    "Information Technology"
+  ],
+  "Chemicals": [
+    "Chemicals"
+  ],
+  "FMCG": [
+    "FMCG",
+    "Fast Moving Consumer Goods"
+  ],
+  "Media": [
+    "Media",
+    "Media Entertainment & Publication"
+  ],
+  "Textiles": [
+    "Textiles"
+  ],
+  "Diversified": [
+    "Diversified"
+  ]
+}
