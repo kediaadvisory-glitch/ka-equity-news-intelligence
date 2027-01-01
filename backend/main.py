@@ -21,7 +21,7 @@ def main():
     parser.add_argument(
         "--hours",
         type=int,
-        choices=[24, 48, 168],
+        choices=[24, 48, 168, 360],
         default=24
     )
 

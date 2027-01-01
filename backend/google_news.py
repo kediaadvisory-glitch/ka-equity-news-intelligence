@@ -234,9 +234,9 @@ def collect_google_news(
     hours=DEFAULT_HOURS
 ):
 
-    if hours not in (24, 48, 168):
+    if hours not in (24, 48, 168, 360):
         raise ValueError(
-            "Supported hours: 24, 48, 168"
+            "Supported hours: 24, 48, 168, 360"
         )
 
     if queries is None:
