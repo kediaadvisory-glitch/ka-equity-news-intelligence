@@ -1,32 +1,47 @@
 
+import argparse
 import json
 import logging
-from datetime import datetime, timezone
-from pathlib import Path
+import time
 
+from pathlib import Path
 from google_news import collect_google_news
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = BASE_DIR / "data"
-OUTPUT_FILE = OUTPUT_DIR / "google_news_test.json"
 
 
 def main():
+
+    parser = argparse.ArgumentParser(
+        description="KA Equity News Intelligence"
+    )
+
+    parser.add_argument(
+        "--hours",
+        type=int,
+        choices=[24, 48, 168],
+        default=24
+    )
+
+    args = parser.parse_args()
+
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s | %(levelname)s | %(message)s"
     )
 
-    print("=" * 55)
-    print("KA EQUITY NEWS INTELLIGENCE")
-    print("Google News RSS Collection Test")
-    print("=" * 55)
+    print("=" * 60)
+    print("KA EQUITY NEWS INTELLIGENCE V2")
+    print(f"News collection period: {args.hours} hours")
+    print("=" * 60)
 
-    started = datetime.now(timezone.utc)
+    started = time.monotonic()
 
     result = collect_google_news(
-        max_workers=5
+        max_workers=5,
+        hours=args.hours
     )
 
     OUTPUT_DIR.mkdir(
@@ -34,10 +49,15 @@ def main():
         exist_ok=True
     )
 
-    with OUTPUT_FILE.open(
+    output_file = OUTPUT_DIR / (
+        f"google_news_{args.hours}h.json"
+    )
+
+    with output_file.open(
         "w",
         encoding="utf-8"
     ) as file:
+
         json.dump(
             result,
             file,
@@ -45,36 +65,48 @@ def main():
             indent=2
         )
 
-    elapsed = (
-        datetime.now(timezone.utc) - started
-    ).total_seconds()
+    elapsed = time.monotonic() - started
 
+    print(f"Collection status: {result['status']}")
     print(f"Queries checked: {result['queries_checked']}")
     print(f"Successful queries: {result['successful_queries']}")
     print(f"Failed queries: {result['failed_queries']}")
+    print(f"Empty queries: {result['empty_queries']}")
+    print(f"Duplicates removed: {result['duplicates_removed']}")
     print(f"Unique articles: {result['total_articles']}")
     print(f"Execution time: {elapsed:.2f} seconds")
-    print(f"Output file: {OUTPUT_FILE}")
 
-    print("\nFirst five headlines:\n")
+    print("\nSOURCE HEALTH")
+    print("-" * 60)
 
-    for index, article in enumerate(
-        result["articles"][:5],
-        start=1
-    ):
+    for source in result["source_results"]:
+
         print(
-            f"{index}. {article['headline']}\n"
-            f"   Published: {article['published_at']}\n"
-            f"   Publisher: {article['publisher']}\n"
+            f"{source['status']:8} | "
+            f"{source['count']:3} articles | "
+            f"{source['duration']:5.2f}s | "
+            f"{source['query']}"
         )
 
-    if result["failed_queries"]:
-        print("\nFailed sources:")
-        for source in result["source_results"]:
-            if source["status"] == "ERROR":
-                print(
-                    f"- {source['query']}: {source['error']}"
-                )
+        if source["error"]:
+            print(f"  Error: {source['error']}")
+
+    print("\nLATEST 10 HEADLINES")
+    print("-" * 60)
+
+    for index, article in enumerate(
+        result["articles"][:10],
+        start=1
+    ):
+
+        print(f"\n{index}. {article['headline']}")
+        print(f"   Publisher: {article['publisher']}")
+        print(f"   Published: {article['published_at']}")
+
+    print(f"\nOutput saved: {output_file}")
+
+    if result["status"] == "FAILED":
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
