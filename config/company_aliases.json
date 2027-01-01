@@ -1,0 +1,280 @@
+{
+  "TCS": [
+    "TCS",
+    "Tata Consultancy Services"
+  ],
+  "SBIN": [
+    "SBI",
+    "State Bank of India"
+  ],
+  "RELIANCE": [
+    "RIL",
+    "Reliance Industries"
+  ],
+  "LT": [
+    "L&T",
+    "Larsen and Toubro"
+  ],
+  "M&M": [
+    "M&M",
+    "Mahindra and Mahindra"
+  ],
+  "ITC": [
+    "ITC"
+  ],
+  "INFY": [
+    "Infosys",
+    "INFY"
+  ],
+  "HAL": [
+    "HAL",
+    "Hindustan Aeronautics"
+  ],
+  "BEL": [
+    "BEL",
+    "Bharat Electronics"
+  ],
+  "PFC": [
+    "PFC",
+    "Power Finance Corporation"
+  ],
+  "RECLTD": [
+    "REC Limited",
+    "REC Ltd"
+  ],
+  "IRCTC": [
+    "IRCTC"
+  ],
+  "MARUTI": [
+    "Maruti",
+    "Maruti Suzuki"
+  ],
+  "HINDUNILVR": [
+    "HUL",
+    "Hindustan Unilever"
+  ],
+  "BHEL": [
+    "BHEL",
+    "Bharat Heavy Electricals"
+  ],
+  "ONGC": [
+    "ONGC"
+  ],
+  "IOC": [
+    "Indian Oil",
+    "IOCL"
+  ],
+  "BPCL": [
+    "BPCL",
+    "Bharat Petroleum"
+  ],
+  "HINDPETRO": [
+    "HPCL",
+    "Hindustan Petroleum"
+  ],
+  "NTPC": [
+    "NTPC"
+  ],
+  "POWERGRID": [
+    "Power Grid",
+    "Powergrid"
+  ],
+  "COALINDIA": [
+    "Coal India",
+    "CIL"
+  ],
+  "HDFCBANK": [
+    "HDFC Bank"
+  ],
+  "ICICIBANK": [
+    "ICICI Bank"
+  ],
+  "AXISBANK": [
+    "Axis Bank"
+  ],
+  "KOTAKBANK": [
+    "Kotak Bank",
+    "Kotak Mahindra Bank"
+  ],
+  "BAJFINANCE": [
+    "Bajaj Finance"
+  ],
+  "BAJAJFINSV": [
+    "Bajaj Finserv"
+  ],
+  "BAJAJ-AUTO": [
+    "Bajaj Auto"
+  ],
+  "BHARTIARTL": [
+    "Bharti Airtel",
+    "Airtel"
+  ],
+  "WIPRO": [
+    "Wipro"
+  ],
+  "HCLTECH": [
+    "HCLTech",
+    "HCL Technologies"
+  ],
+  "TECHM": [
+    "Tech Mahindra"
+  ],
+  "TATASTEEL": [
+    "Tata Steel"
+  ],
+  "JSWSTEEL": [
+    "JSW Steel"
+  ],
+  "HINDALCO": [
+    "Hindalco"
+  ],
+  "VEDL": [
+    "Vedanta"
+  ],
+  "HINDZINC": [
+    "Hindustan Zinc"
+  ],
+  "NATIONALUM": [
+    "NALCO",
+    "National Aluminium"
+  ],
+  "SAIL": [
+    "SAIL",
+    "Steel Authority of India"
+  ],
+  "NMDC": [
+    "NMDC"
+  ],
+  "ULTRACEMCO": [
+    "UltraTech",
+    "UltraTech Cement"
+  ],
+  "AMBUJACEM": [
+    "Ambuja Cement",
+    "Ambuja Cements"
+  ],
+  "ACC": [
+    "ACC Limited",
+    "ACC Cement"
+  ],
+  "SUNPHARMA": [
+    "Sun Pharma",
+    "Sun Pharmaceutical"
+  ],
+  "DRREDDY": [
+    "Dr Reddy's",
+    "Dr Reddy"
+  ],
+  "CIPLA": [
+    "Cipla"
+  ],
+  "DIVISLAB": [
+    "Divi's Laboratories",
+    "Divis Labs"
+  ],
+  "APOLLOHOSP": [
+    "Apollo Hospitals"
+  ],
+  "ASIANPAINT": [
+    "Asian Paints"
+  ],
+  "TITAN": [
+    "Titan Company"
+  ],
+  "NESTLEIND": [
+    "Nestle India"
+  ],
+  "BRITANNIA": [
+    "Britannia"
+  ],
+  "DABUR": [
+    "Dabur"
+  ],
+  "MARICO": [
+    "Marico"
+  ],
+  "DMART": [
+    "DMart",
+    "Avenue Supermarts"
+  ],
+  "TRENT": [
+    "Trent Limited",
+    "Trent Ltd"
+  ],
+  "ETERNAL": [
+    "Eternal Limited",
+    "Eternal Ltd",
+    "Zomato"
+  ],
+  "PAYTM": [
+    "Paytm",
+    "One 97 Communications"
+  ],
+  "NYKAA": [
+    "Nykaa"
+  ],
+  "LICI": [
+    "LIC",
+    "Life Insurance Corporation"
+  ],
+  "CDSL": [
+    "CDSL"
+  ],
+  "BSE": [
+    "BSE Limited",
+    "BSE Ltd"
+  ],
+  "MCX": [
+    "MCX",
+    "Multi Commodity Exchange"
+  ],
+  "IEX": [
+    "IEX",
+    "Indian Energy Exchange"
+  ],
+  "IRFC": [
+    "IRFC",
+    "Indian Railway Finance Corporation"
+  ],
+  "RVNL": [
+    "RVNL",
+    "Rail Vikas Nigam"
+  ],
+  "NBCC": [
+    "NBCC"
+  ],
+  "HUDCO": [
+    "HUDCO"
+  ],
+  "IREDA": [
+    "IREDA"
+  ],
+  "NHPC": [
+    "NHPC"
+  ],
+  "SJVN": [
+    "SJVN"
+  ],
+  "GAIL": [
+    "GAIL"
+  ],
+  "DLF": [
+    "DLF"
+  ],
+  "ADANIENT": [
+    "Adani Enterprises"
+  ],
+  "ADANIPORTS": [
+    "Adani Ports"
+  ],
+  "ADANIGREEN": [
+    "Adani Green",
+    "Adani Green Energy"
+  ],
+  "ADANIPOWER": [
+    "Adani Power"
+  ],
+  "ADANIENSOL": [
+    "Adani Energy Solutions"
+  ]
+}

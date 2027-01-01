@@ -72,6 +72,64 @@ def build_index(companies):
     return unique_index, by_isin
 
 
+
+def load_custom_aliases(companies, index):
+
+    config = BASE_DIR / "config" / "company_aliases.json"
+
+    aliases = json.loads(
+        config.read_text(encoding="utf-8")
+    )
+
+    symbols = defaultdict(set)
+
+    for company in companies:
+        for symbol in company["nse_symbols"]:
+            symbols[symbol.upper()].add(company["isin"])
+
+    custom = defaultdict(set)
+    uppercase_rules = {}
+
+    for symbol, names in aliases.items():
+
+        isins = symbols.get(symbol, set())
+
+        if len(isins) != 1:
+            continue
+
+        isin = next(iter(isins))
+
+        for name in names:
+
+            alias = normalize(name)
+
+            if not alias:
+                continue
+
+            custom[alias].add(isin)
+
+            if name.isupper():
+                uppercase_rules[alias] = name
+
+    added = 0
+
+    for alias, isins in custom.items():
+
+        if len(isins) != 1:
+            continue
+
+        isin = next(iter(isins))
+
+        if alias in index and index[alias] != isin:
+            continue
+
+        if alias not in index:
+            index[alias] = isin
+            added += 1
+
+    return uppercase_rules, added
+
+
 def match_article(article, index, by_isin):
 
     headline = normalize(
@@ -92,7 +150,7 @@ def match_article(article, index, by_isin):
     for i, word in enumerate(words):
 
         for length in range(
-            2, min(max_words, len(words) - i) + 1
+            1, min(max_words, len(words) - i) + 1
         ):
 
             start = word.start()
@@ -100,6 +158,23 @@ def match_article(article, index, by_isin):
 
             alias = text[start:end]
             isin = index.get(alias)
+
+            if isin and alias in UPPERCASE_RULES:
+
+                original = str(
+                    article.get("headline", "")
+                )
+
+                rule = UPPERCASE_RULES[alias]
+
+                pattern = (
+                    r"(?<!\w)" +
+                    re.escape(rule) +
+                    r"(?!\w)"
+                )
+
+                if not re.search(pattern, original):
+                    continue
 
             if isin:
                 candidates.append((
@@ -163,7 +238,16 @@ def main():
 
     global MAX_ALIAS_WORDS
 
+    global UPPERCASE_RULES
+
     index, by_isin = build_index(companies)
+
+    UPPERCASE_RULES, added = load_custom_aliases(
+        companies, index
+    )
+
+    print("Custom aliases added:", added)
+
 
     MAX_ALIAS_WORDS = max(
         (len(alias.split()) for alias in index),
