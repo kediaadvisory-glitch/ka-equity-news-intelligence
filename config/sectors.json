@@ -1,0 +1,22 @@
+{
+  "Oil & Gas": "(oil OR gas OR refining OR petroleum)",
+  "Realty": "(realty OR real estate OR housing)",
+  "Power": "(power OR electricity OR renewable energy)",
+  "Pharma & Health": "(pharma OR healthcare OR USFDA OR hospitals)",
+  "Services": "(logistics OR commercial services)",
+  "Banks": "(banks OR banking OR deposits OR credit growth)",
+  "Construction": "(construction OR infrastructure OR EPC)",
+  "Auto": "(automobile OR auto sales OR electric vehicles)",
+  "Telecom": "(telecom OR spectrum OR subscribers)",
+  "Consumer Services": "(retail OR hotels OR restaurants)",
+  "Capital Goods": "(capital goods OR engineering OR machinery)",
+  "Financial Services": "(NBFC OR insurance OR mutual funds)",
+  "Metals": "(steel OR aluminium OR copper OR mining)",
+  "Consumer Durables": "(consumer durables OR electronics OR appliances)",
+  "Cement & Materials": "(cement OR building materials)",
+  "IT": "(IT sector OR software OR technology)",
+  "Chemicals": "(chemicals OR fertilizers OR specialty chemicals)",
+  "FMCG": "(FMCG OR consumer goods)",
+  "Media": "(media OR broadcasting OR entertainment)",
+  "Textiles": "(textiles OR garments OR yarn OR apparel)"
+}
